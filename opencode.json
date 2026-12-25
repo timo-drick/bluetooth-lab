@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "bluetooth-lab": {
+        "type": "remote",
+        "url": "http://127.0.0.1:7332/mcp",
+        "oauth": false,
+        "codemode": false
+      }
+    }
+  }
+}
